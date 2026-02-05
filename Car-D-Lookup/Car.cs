@@ -15,8 +15,10 @@ namespace CarStuff
             GetModel();
         }
 
-        public Car(Guid id, string model) { ID = id; Model = model; }
-        
+        public Car(Guid id, string model) 
+        { 
+            ID = id; Model = model; 
+        }
         
         public string GetModel()
         {
