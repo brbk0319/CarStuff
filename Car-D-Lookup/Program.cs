@@ -1,8 +1,10 @@
-﻿using CarStuff;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Runtime.ConstrainedExecution;
 using System.Text;
+using CarStuff;
+using GarageStuff;
+
 
 namespace ZoomZoom
 {
@@ -10,18 +12,15 @@ namespace ZoomZoom
     {
         public static void Main()
         {
-            Dictionary<Guid, Car> carDictionary = new();
+            Garage garage = new Garage();
 
             Car car1 = new Car();
             Car car2 = new Car();
 
-            carDictionary.Add(car1.ID, car1);
-            carDictionary.Add(car2.ID, car2);
+            garage.AddCar(car1);
+            garage.AddCar(car2);
 
-            foreach (var key in carDictionary.Keys)
-            {
-                Console.WriteLine($"ID: {key} | Model: {carDictionary[key].Model}");
-            }
+            garage.DisplayCars();
         }
     }
 }
